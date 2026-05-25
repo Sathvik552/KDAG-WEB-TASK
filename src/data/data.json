@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1",
+    "title": "Understanding Neural Networks from Scratch",
+    "author": "Priya Sharma",
+    "date": "2026-04-10",
+    "domain": "Data Science",
+    "tags": ["Machine Learning", "Deep Learning", "Python"],
+    "summary": "A beginner-friendly walkthrough of how neural networks actually work — from perceptrons to backpropagation — without drowning in math.",
+    "content": "## Introduction\n\nNeural networks are at the heart of modern AI. But what exactly are they? At their core, a neural network is a computational model loosely inspired by the human brain — a collection of interconnected nodes (neurons) that process information by passing signals to one another.\n\n## The Perceptron: The Simplest Neural Unit\n\nA single neuron, or **perceptron**, takes a set of inputs, multiplies each by a weight, sums them up, adds a bias, and passes the result through an **activation function**. The output is either a classification (0 or 1) or a continuous value.\n\n```python\ndef perceptron(inputs, weights, bias):\n    z = sum(w * x for w, x in zip(weights, inputs)) + bias\n    return 1 if z > 0 else 0\n```\n\n## Layers in a Neural Network\n\nA **deep neural network** is built by stacking layers:\n- **Input Layer** – receives raw features\n- **Hidden Layers** – learn abstract representations\n- **Output Layer** – produces the final prediction\n\nEach layer applies a linear transformation followed by a non-linear activation function like ReLU or Sigmoid.\n\n## Backpropagation\n\nTraining a network means finding the weights that minimize the **loss function**. This is done using **gradient descent** — iteratively adjusting weights in the direction that reduces the error. Backpropagation is the efficient algorithm that computes these gradients layer by layer using the chain rule.\n\n## Key Takeaways\n\n- Neural networks learn by adjusting weights through gradient descent.\n- Depth (more layers) allows learning complex patterns.\n- Activation functions introduce the non-linearity needed for complex tasks.\n\nStart small, experiment with simple datasets like MNIST, and build your intuition before diving into transformers!"
+  },
+  {
+    "id": "2",
+    "title": "React State Management: A Practical Guide",
+    "author": "Arjun Mehta",
+    "date": "2026-03-22",
+    "domain": "Technology",
+    "tags": ["React", "JavaScript", "Frontend"],
+    "summary": "Confused by useState, useReducer, Context API, and Zustand? This guide cuts through the noise and tells you exactly when to use each.",
+    "content": "## Why State Management Matters\n\nState is the lifeblood of any React application. It dictates what your users see and how your UI responds. Getting it wrong leads to prop drilling nightmares, performance bottlenecks, and bugs that are nearly impossible to trace.\n\n## useState: The Workhorse\n\n`useState` is your first stop for local, component-level state. Use it for:\n- Toggle values (open/closed, show/hide)\n- Form input values\n- Counters, timers\n\n```jsx\nconst [count, setCount] = useState(0);\n```\n\n## useReducer: When Logic Gets Complex\n\nWhen state transitions have rules (e.g. a shopping cart), `useReducer` gives you a centralized reducer function and cleaner update logic.\n\n```jsx\nconst [state, dispatch] = useReducer(reducer, initialState);\n```\n\n## Context API: Sharing Without Prop Drilling\n\nContext lets you broadcast state to any component in the tree. Great for:\n- Theme (dark/light mode)\n- Auth state\n- Language/locale\n\nAvoid overusing it for frequently-changing state — it can cause re-renders.\n\n## Zustand: When You Need More\n\nFor larger apps, `Zustand` offers a minimal, un-opinionated global store. It's simpler than Redux and doesn't require wrapping your app in providers.\n\n## The Decision Framework\n\n| Scope | Tool |\n|---|---|\n| Component-local | useState |\n| Complex local logic | useReducer |\n| Cross-tree sharing | Context API |\n| Global app state | Zustand / Redux |\n\nChoose the simplest tool that solves your problem. Don't reach for global state when local state will do."
+  },
+  {
+    "id": "3",
+    "title": "The Psychology of Money: Key Lessons",
+    "author": "Sneha Reddy",
+    "date": "2026-02-15",
+    "domain": "Finance",
+    "tags": ["Personal Finance", "Investing", "Mindset"],
+    "summary": "Morgan Housel's book changed how millions think about wealth. Here are the most actionable lessons distilled into a quick read.",
+    "content": "## Why Behavior Beats Intelligence in Finance\n\nFinancial success has less to do with what you know and more to do with how you behave. The smartest investors lose money when fear or greed overrides logic.\n\n## Lesson 1: Wealth Is What You Don't See\n\nRich is about spending. **Wealthy** is about what you keep. The person driving a luxury car might be broke; the quiet neighbor with a modest lifestyle might have a ₹2 crore portfolio.\n\n## Lesson 2: Compounding Needs Time, Not Genius\n\nWarren Buffett's net worth is largely a function of how long he has been investing, not just how smart he is. Starting at 25 vs 35 can mean a 5x difference in final wealth at 65, even with identical annual returns.\n\n## Lesson 3: Room for Error\n\nAlways maintain a **margin of safety**. Don't optimize for the best-case scenario. Plan for the unexpected by keeping 6 months of expenses liquid.\n\n## Lesson 4: You Are Not a Spreadsheet\n\nRational decisions on paper don't account for how you'll feel during a 40% market crash. Design a strategy you can stick to emotionally, not just mathematically.\n\n## Lesson 5: Save Without a Goal\n\nSaving for specific goals is good, but saving without a specific goal — just building optionality — is even more powerful. Wealth gives you freedom to act when opportunities arise.\n\n## Final Thought\n\nMoney's greatest value is its ability to buy you time and choices. The goal isn't to maximize returns — it's to avoid financial decisions you'll regret."
+  },
+  {
+    "id": "4",
+    "title": "How IPL Analytics Changed Cricket Strategy",
+    "author": "Vikram Nair",
+    "date": "2026-01-30",
+    "domain": "Sports",
+    "tags": ["Cricket", "Data Analytics", "IPL"],
+    "summary": "From wagon wheels to Hawk-Eye, data has silently revolutionized how teams build squads, set fields, and plan match strategies in the IPL.",
+    "content": "## The Data Revolution in Cricket\n\nCricket has always been a game of numbers — averages, strike rates, economy rates. But the IPL transformed this from scorekeeping into a **strategic weapon**. Every franchise now employs data analysts, and decisions once made on gut feel are now driven by dashboards.\n\n## Auction Strategy and Player Valuation\n\nFranchises use models to estimate player value beyond traditional stats. Metrics like **impact runs** (how much better/worse a batter performed vs a replacement-level player), **pressure index**, and **boundary percentage** in death overs inform auction bids worth crores.\n\n## Field Placement Optimization\n\nUsing shot-zone heat maps, captains set fields that block a batter's strongest zones. A batter who hits 40% of their runs through midwicket will find that area covered with two fielders.\n\n## Matchup Analysis\n\nLeft-arm pace vs right-hand batter. Off-spin vs left-hander. Analytics teams build **batter-bowler matchup matrices** to plan bowling rotations, especially in the powerplay and death overs.\n\n## Predicting Toss Advantage\n\nHistorical pitch data and dew analysis guide toss decisions. At certain venues, chasing at night with dew assistance has a measurably higher win rate — and teams factor this into their auction priorities for strong bowling attacks.\n\n## What This Means for Fans\n\nAnalytics doesn't kill the drama — it deepens it. Understanding why a team made a decision, and what the data said, adds a whole new layer to watching cricket.\n\nThe next time a captain makes an unexpected bowling change in the 15th over, there's a good chance an algorithm suggested it."
+  },
+  {
+    "id": "5",
+    "title": "Git & GitHub: A Survival Guide for Beginners",
+    "author": "Tanvi Joshi",
+    "date": "2026-03-05",
+    "domain": "Technology",
+    "tags": ["Git", "Version Control", "Open Source"],
+    "summary": "Stop being scared of merge conflicts. This guide walks you through Git fundamentals, branching strategies, and the GitHub workflow every developer must know.",
+    "content": "## Why Git Feels Hard (And Why It Isn't)\n\nGit has a steep conceptual curve, not a steep learning curve. Once you understand **what** it's doing — tracking snapshots of your code over time — everything clicks.\n\n## The Three States\n\nEvery file in a Git repo lives in one of three states:\n1. **Modified** – changed but not staged\n2. **Staged** – marked for the next commit\n3. **Committed** – safely stored in the local database\n\n## Essential Commands\n\n```bash\ngit init                  # initialize a repo\ngit add .                 # stage all changes\ngit commit -m \"message\"   # save a snapshot\ngit push origin main      # push to GitHub\ngit pull origin main      # get latest changes\ngit status                # see what's changed\ngit log --oneline         # view commit history\n```\n\n## Branching: The Real Power\n\nBranches let you develop features in isolation. The golden rule: **never commit directly to main**.\n\n```bash\ngit checkout -b feature/login   # create and switch to new branch\ngit merge feature/login          # merge back to main\n```\n\n## Handling Merge Conflicts\n\nConflicts happen when two branches edit the same line. Git marks them clearly:\n\n```\n<<<<<<< HEAD\nyour change\n=======\ntheir change\n>>>>>>> feature/login\n```\n\nPick the right version, delete the markers, and commit.\n\n## The GitHub Workflow\n\n1. Fork or clone the repo\n2. Create a branch\n3. Make changes and commit\n4. Push and open a **Pull Request**\n5. Review, discuss, merge\n\nThis workflow scales from personal projects to open-source codebases with thousands of contributors."
+  },
+  {
+    "id": "6",
+    "title": "Exploratory Data Analysis: The Underrated Skill",
+    "author": "Priya Sharma",
+    "date": "2026-04-28",
+    "domain": "Data Science",
+    "tags": ["EDA", "Python", "Pandas", "Visualization"],
+    "summary": "Before you train any model, you need to understand your data. EDA is the detective work that separates good data scientists from great ones.",
+    "content": "## What is EDA?\n\nExploratory Data Analysis (EDA) is the process of visually and statistically summarizing a dataset before applying any models. It's your chance to **understand the story the data is trying to tell**.\n\n## Step 1: Load and Inspect\n\n```python\nimport pandas as pd\ndf = pd.read_csv('data.csv')\nprint(df.shape)       # rows and columns\ndf.head()             # first 5 rows\ndf.info()             # data types and nulls\ndf.describe()         # summary statistics\n```\n\n## Step 2: Handle Missing Values\n\n```python\ndf.isnull().sum()     # count missing per column\ndf.dropna()           # drop rows with any null\ndf.fillna(df.mean())  # fill with column mean\n```\n\n## Step 3: Distributions and Outliers\n\nHistograms reveal the shape of numerical distributions. Box plots expose outliers. Use `seaborn` for fast, readable plots:\n\n```python\nimport seaborn as sns\nsns.histplot(df['age'], kde=True)\nsns.boxplot(x=df['salary'])\n```\n\n## Step 4: Correlation\n\n```python\ndf.corr()                          # correlation matrix\nsns.heatmap(df.corr(), annot=True) # visualize it\n```\n\nHigh correlation between two features? You might have multicollinearity — a problem for linear models.\n\n## Step 5: Ask Questions\n\nEDA is driven by curiosity. Some starter questions:\n- Which features have the most missing data?\n- Are the target classes balanced?\n- Are there obvious relationships between features?\n\nA model built on poorly understood data will inherit all its flaws. Spend more time on EDA — it almost always pays off."
+  },
+  {
+    "id": "7",
+    "title": "Index Funds vs Active Funds: What the Data Says",
+    "author": "Rohan Kapoor",
+    "date": "2026-01-12",
+    "domain": "Finance",
+    "tags": ["Investing", "Mutual Funds", "Personal Finance"],
+    "summary": "Decades of data show most actively managed funds underperform their benchmark. But is passive investing always the right answer? A nuanced look.",
+    "content": "## The Great Debate\n\nEvery investor faces the same question: should I pay more for an actively managed fund and hope a smart manager beats the market, or just buy an index fund that tracks it?\n\n## What Research Shows\n\nThe **SPIVA Report** (S&P Index vs Active) shows that over a 10-year period, **85–90% of large-cap active funds underperform their benchmark** after fees. This isn't a fluke — it's been consistent for decades.\n\n## Why Active Funds Struggle\n\n1. **Fees compound negatively** – A 1.5% expense ratio vs 0.1% might seem small, but over 30 years it can cost 30–40% of your final corpus.\n2. **Market efficiency** – In large-cap markets, prices already reflect publicly available information, making it hard to consistently find mispriced stocks.\n3. **Benchmark hugging** – Many \"active\" funds quietly hold similar weights to the index, offering no real differentiation.\n\n## When Active Makes Sense\n\n- **Small and mid-cap space** – Less analyst coverage means more inefficiency to exploit.\n- **Specific themes** – ESG, sector-specific, or emerging market funds where expertise matters.\n- **Alternatives** – Hedge funds, private equity (not accessible to most retail investors).\n\n## A Simple Framework\n\nFor most retail investors building long-term wealth:\n- **Core (70–80%)**: Nifty 50 or Total Market index fund\n- **Satellite (20–30%)**: Actively managed mid/small-cap or thematic fund\n\n## Final Verdict\n\nIndex funds win on cost, consistency, and simplicity. But a well-chosen active fund in the right category can add value. Know the evidence, then decide."
+  },
+  {
+    "id": "8",
+    "title": "CSS Grid vs Flexbox: When to Use What",
+    "author": "Tanvi Joshi",
+    "date": "2026-02-20",
+    "domain": "Technology",
+    "tags": ["CSS", "Frontend", "Web Design"],
+    "summary": "Both CSS Grid and Flexbox are powerful layout tools, but they solve different problems. Here's a practical guide to choosing the right one.",
+    "content": "## The Mental Model\n\nThe simplest distinction:\n- **Flexbox** → one-dimensional layout (a row OR a column)\n- **CSS Grid** → two-dimensional layout (rows AND columns simultaneously)\n\nIf you're laying out items in a single direction, use Flexbox. If you need to control both axes, use Grid.\n\n## Flexbox: Best For\n\n- Navigation bars\n- Centering elements\n- Distributing items in a row/column with spacing\n- Card layouts where you only care about one axis\n\n```css\n.nav {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n}\n```\n\n## CSS Grid: Best For\n\n- Full page layouts\n- Dashboard-style interfaces\n- Overlapping elements\n- Responsive grids where cells span multiple tracks\n\n```css\n.dashboard {\n  display: grid;\n  grid-template-columns: 250px 1fr;\n  grid-template-rows: 60px 1fr;\n  height: 100vh;\n}\n```\n\n## They Work Together\n\nYou'll often use both. A page **layout** with Grid, and the **components within** each section using Flexbox. This is the modern standard.\n\n## Auto-fit + minmax: The Responsive Magic Trick\n\n```css\n.cards {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));\n  gap: 1.5rem;\n}\n```\n\nThis single declaration creates a responsive card grid with no media queries.\n\n## Summary Table\n\n| Scenario | Use |\n|---|---|\n| Navbar items | Flexbox |\n| Page layout | Grid |\n| Card row | Either |\n| Complex dashboard | Grid |\n| Vertically centering | Flexbox |\n\nBoth tools are now universally supported. Learn both deeply — they're among the most used CSS features in production."
+  }
+]
